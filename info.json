@@ -1,0 +1,16 @@
+{
+    "name": "star-segment",
+    "version": "0.0.3",
+    "title": "Star Segment",
+    "author": "Magistr-Djo",
+    "factorio_version": "2.0",
+	"homepage": "https://discord.gg/Mu7zkD7THf",                       
+    "description": "Star segment",
+    "dependencies": [
+	"base >= 2.0.7",
+	"space-age >= 2.0.7",
+	"PlanetsLib",
+	"star-segment-graphic-1",
+	"star-segment-graphic-2"
+	]
+}

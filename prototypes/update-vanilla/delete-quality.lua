@@ -1,0 +1,27 @@
+DELET ("tips-and-tricks-item-category","quality")
+DELET ("tips-and-tricks-item","quality")
+DELET ("tips-and-tricks-item","quality-factoriopedia")
+DELET ("tips-and-tricks-item","quality-modules")
+DELET ("tips-and-tricks-item","quality-probabilities")
+
+DELET ("produce-achievement","crafting-with-quality")
+DELET ("module-transfer-achievement","make-it-better")
+DELET ("equip-armor-achievement","look-at-my-shiny-rare-armor")
+DELET ("use-item-achievement","todays-fish-is-trout-a-la-creme")
+DELET ("produce-achievement","my-modules-are-legendary")
+DELET ("place-equipment-achievement","no-room-for-more")
+DELET ("complete-objective-achievement","work-around-the-clock")
+
+DELET ("technology","quality-module")
+DELET ("technology","quality-module-2")
+DELET ("technology","quality-module-3")
+DELET ("technology","epic-quality")
+DELET ("technology","legendary-quality")
+
+DELET ("recipe","quality-module")
+DELET ("recipe","quality-module-2")
+DELET ("recipe","quality-module-3")
+
+DELET ("module","quality-module")
+DELET ("module","quality-module-2")
+DELET ("module","quality-module-3")

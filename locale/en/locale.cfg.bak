@@ -1,0 +1,78 @@
+[space-location-name]
+star=Cadius
+taknil=Taknil
+liknieus=Lykneus
+boros=Boros
+piac=Pyac
+
+mirgien=Mirgen
+fiedorik=Fedorik
+chiejm=Heim
+pacatak=Pachatak
+sekundum=Secundum
+tuolao=Tuolao
+
+sviat-jarik=Svaytyarik
+cyencirumus=Cencirumus
+ciklil=Cyclil
+kaspi-an=Caspian
+garieran=Gareran
+
+nims=Nims
+sihierentum=Sigerentum
+vysofliet=Vysoflyet
+ultiersonnie=Ultersonne
+uzbrojs=Uzbrois
+
+almasar=Almashar
+timerberh=Timerberg
+andrieastier=Andeaster
+pontus=Pontus
+tietrarchus=Tetrarchus
+najmsach=Naymshah
+
+
+solar-system-edge=Cadius system edge
+taknil-system-edge=Taknil system edge
+liknieus-system-edge=Lykneus system edge
+boros-system-edge=Boros system edge
+piac-system-edge=Pyac system edge
+
+mirgien-system-edge=Mirgen system edge
+fiedorik-system-edge=Fedorik system edge
+chiejm-system-edge=Heim system edge
+pacatak-system-edge=Pachatak system edge
+sekundum-system-edge=Secundum system edge
+tuolao-system-edge=Tuolao system edge
+
+sviat-jarik-system-edge=Svaytyarik system edge
+cyencirumus-system-edge=Cencirumus system edge
+ciklil-system-edge=Cyclil system edge
+kaspi-an-system-edge=Caspian system edge
+garieran-system-edge=Gareran system edge
+
+nims-system-edge=Nims system edge
+sihierentum-system-edge=Sigerentum system edge
+vysofliet-system-edge=Vysoflyet system edge
+ultiersonnie-system-edge=Ultersonne system edge
+uzbrojs-system-edge=Uzbrois system edge
+
+almasar-system-edge=Almashar system edge
+timerberh-system-edge=Timerberg system edge
+andrieastier-system-edge=Andeaster system edge
+pontus-system-edge=Pontus system edge
+tietrarchus-system-edge=Tetrarchus system edge
+najmsach-system-edge=Naymshah system edge
+
+
+avhust=Avgust
+likvid=Liquid
+likvid-asteroid-belt=Liquid asteroid belt
+
+[space-location-description]
+solar-system-edge=This is the end! are believed, it's just the begin. New stars and worlds are waiting for you.
+
+
+[item-name]
+sand=Sand
+glass=Glass

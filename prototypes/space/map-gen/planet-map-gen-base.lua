@@ -1,0 +1,118 @@
+local planet_map_gen = {}
+
+planet_map_gen.base_planet = function()
+  return
+  {
+
+	property_expression_names =
+    {
+      elevation = "elevation_basic",
+      temperature = "temperature_basic",
+      moisture = "moisture_basic",
+      aux = "aux_basic",
+      cliffiness = "cliffiness_basic",
+      cliff_elevation = "cliff_elevation_from_elevation",
+    },
+    cliff_settings =
+    {
+      name = "cliff",
+      control = "nauvis_cliff",
+      cliff_smoothing = 0
+    },
+    autoplace_controls =
+    {
+      --["iron-ore"] = {},
+      --["copper-ore"] = {},
+	  --["vulcanus_coal"] = {},
+	  --["vanadium_ore"] = {},
+	  --["natural_gas"] = {},
+	  --["carbon-ore"] = {},
+      ["stone"] = {},
+      --["coal"] = {},
+      --["uranium-ore"] = {},
+      --["crude-oil"] = {},
+      --["water"] = {},
+      --["trees"] = {},
+      --["enemy-base"] = {},
+      --["rocks"] = {},
+      --["starting_area_moisture"] = {},
+      --["nauvis_cliff"] = {}
+    },
+    autoplace_settings =
+    {
+      ["tile"] =
+      {
+        settings =
+        {
+		  --["volcanic-soil-dark"] = {},
+          --["volcanic-soil-light"] = {},
+          --["volcanic-ash-soil"] = {},
+          --["dry-dirt"] = {},
+		  --["volcanic-ash-flats"] = {},
+          --["volcanic-ash-light"] = {},
+          --["volcanic-ash-dark"] = {},
+          --["fulgoran-dunes"] = {},
+		  --["dust-patchy"] = {},
+          ["dust-lumpy"] = {},
+          --["dust-crests"] = {},
+          --["dust-flat"] = {},
+          --["dirt-1"] = {},
+          --["dirt-2"] = {},
+          --["dirt-3"] = {},
+          --["dirt-4"] = {},
+          --["dirt-5"] = {},
+          --["dirt-6"] = {},
+          --["dirt-7"] = {},
+          --["sand-1"] = {},
+          --["sand-2"] = {},
+          --["sand-3"] = {},
+          --["red-desert-0"] = {},
+          --["red-desert-1"] = {},
+          --["red-desert-2"] = {},
+          --["red-desert-3"] = {}
+        }
+      },
+      ["decorative"] =
+      {
+        settings =
+        {
+          --["v-brown-carpet-grass"] = {},
+          --["v-green-hairy-grass"] = {},
+          --["v-brown-hairy-grass"] = {},
+          --["v-red-pita"] = {},
+          --["tiny-sulfur-rock"] = {},
+          --["tiny-fulgora-rock"] = {},
+		  --["tiny-volcanic-rock"] = {},
+          --["small-sulfur-rock"] = {},
+          --["small-fulgora-rock"] = {},
+		  --["small-volcanic-rock"] = {},
+		  --["ashland-lichen-tree-sturm"] = {},
+          --["calcite-stain"] = {}
+        }
+      },
+      ["entity"] =
+      {
+        settings =
+        {
+          --["iron-ore"] = {},
+          --["copper-ore"] = {},
+          ["stone"] = {},
+		  --["vanadium-ore"] = {},
+		  --["carbon-ore"] = {},
+		  --["natural-gas-geyser"] = {},
+          --["coal"] = {},
+          --["crude-oil"] = {},
+          --["uranium-ore"] = {},
+          --["fish"] = {},
+          --["big-sand-rock"] = {},
+          --["huge-rock"] = {},
+          --["big-rock"] = {},
+		  --["ashland-lichen-tree"] = {},
+          --["ashland-lichen-tree-flaming"] = {},
+        }
+      }
+    }
+  }
+end
+
+return planet_map_gen

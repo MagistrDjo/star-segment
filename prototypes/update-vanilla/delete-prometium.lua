@@ -1,0 +1,6 @@
+DELET ("asteroid","huge-promethium-asteroid")
+DELET ("asteroid","big-promethium-asteroid")
+DELET ("asteroid","medium-promethium-asteroid")
+DELET ("asteroid","small-promethium-asteroid")
+DELET ("asteroid-chunk","promethium-asteroid-chunk")
+DELET ("item","promethium-asteroid-chunk")
